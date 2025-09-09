@@ -1,0 +1,314 @@
+[
+  {
+    "id": "1001",
+    "name": "John Wesley Sebastian",
+    "position": "Super Admin",
+    "notes": "Super Admin should be able to add new people and assign them access",
+    "is_active": true,
+    "created_at": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": "1002",
+    "name": "Vincent Jennosa",
+    "position": "Super Admin",
+    "notes": "Admin should be able to add new items, log inventory in, correct any discrepancy",
+    "is_active": true,
+    "created_at": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": "1003",
+    "name": "Mathieu Blandin",
+    "position": "Admin",
+    "notes": "",
+    "is_active": true,
+    "created_at": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": "1004",
+    "name": "Timothy Hoey",
+    "position": "Employee",
+    "notes": "",
+    "is_active": true,
+    "created_at": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": "1005",
+    "name": "Jerin Lesley Sebastian",
+    "position": "Admin",
+    "notes": "",
+    "is_active": true,
+    "created_at": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": "1006",
+    "name": "Gilma Kelly",
+    "position": "Employee",
+    "notes": "",
+    "is_active": true,
+    "created_at": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": "1007",
+    "name": "Winder L Alvarez",
+    "position": "Employee",
+    "notes": "",
+    "is_active": true,
+    "created_at": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": "1008",
+    "name": "Julio C Alvarracin",
+    "position": "Log Inventory",
+    "notes": "",
+    "is_active": true,
+    "created_at": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": "1009",
+    "name": "Segundo E Castillo",
+    "position": "Employee",
+    "notes": "",
+    "is_active": true,
+    "created_at": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": "1010",
+    "name": "Jaime L Criollo",
+    "position": "Employee",
+    "notes": "",
+    "is_active": true,
+    "created_at": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": "1011",
+    "name": "Juan C Duchi",
+    "position": "Log Inventory",
+    "notes": "",
+    "is_active": true,
+    "created_at": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": "1012",
+    "name": "Miguel Espinoza",
+    "position": "Employee",
+    "notes": "",
+    "is_active": true,
+    "created_at": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": "1013",
+    "name": "Rui Fidalgo",
+    "position": "Log Inventory",
+    "notes": "",
+    "is_active": true,
+    "created_at": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": "1014",
+    "name": "Patricio F Guallpa",
+    "position": "Log Inventory",
+    "notes": "",
+    "is_active": true,
+    "created_at": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": "1015",
+    "name": "Segundo I Naula",
+    "position": "Log Inventory",
+    "notes": "",
+    "is_active": true,
+    "created_at": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": "1016",
+    "name": "Justo G Paredes",
+    "position": "Log Inventory",
+    "notes": "",
+    "is_active": true,
+    "created_at": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": "1017",
+    "name": "Darwin J Rivas",
+    "position": "Employee",
+    "notes": "",
+    "is_active": true,
+    "created_at": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": "1018",
+    "name": "Colin Smallman",
+    "position": "Log Inventory",
+    "notes": "",
+    "is_active": true,
+    "created_at": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": "1019",
+    "name": "Luis A Urgiles",
+    "position": "Employee",
+    "notes": "",
+    "is_active": true,
+    "created_at": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": "1020",
+    "name": "Fernando M Urgiles",
+    "position": "Employee",
+    "notes": "",
+    "is_active": true,
+    "created_at": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": "1021",
+    "name": "Freddy A Estrada",
+    "position": "Employee",
+    "notes": "",
+    "is_active": true,
+    "created_at": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": "1022",
+    "name": "Geoffrey Duval",
+    "position": "Employee",
+    "notes": "",
+    "is_active": true,
+    "created_at": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": "1023",
+    "name": "John S Cappelli",
+    "position": "Employee",
+    "notes": "",
+    "is_active": true,
+    "created_at": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": "1024",
+    "name": "David Monastersky",
+    "position": "Employee",
+    "notes": "",
+    "is_active": true,
+    "created_at": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": "1025",
+    "name": "Keith R Irish",
+    "position": "Employee",
+    "notes": "",
+    "is_active": true,
+    "created_at": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": "1026",
+    "name": "Roger Aleman ",
+    "position": "Employee",
+    "notes": "",
+    "is_active": true,
+    "created_at": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": "1027",
+    "name": "Flaviano Alvez Demoura ",
+    "position": "Employee",
+    "notes": "",
+    "is_active": true,
+    "created_at": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": "1028",
+    "name": "Wilfrido Andy",
+    "position": "Employee",
+    "notes": "",
+    "is_active": true,
+    "created_at": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": "1029",
+    "name": "Matheus Assuncao DeSa",
+    "position": "Employee",
+    "notes": "",
+    "is_active": true,
+    "created_at": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": "1030",
+    "name": "Robert D Baan",
+    "position": "Employee",
+    "notes": "",
+    "is_active": true,
+    "created_at": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": "1031",
+    "name": "Joshua L DeGroodt",
+    "position": "Employee",
+    "notes": "",
+    "is_active": true,
+    "created_at": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": "1032",
+    "name": "Wanderson Gomes Pereira",
+    "position": "Employee",
+    "notes": "",
+    "is_active": true,
+    "created_at": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": "1033",
+    "name": "Faud J Haddad",
+    "position": "Employee",
+    "notes": "",
+    "is_active": true,
+    "created_at": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": "1034",
+    "name": "Rolando Lancho",
+    "position": "Employee",
+    "notes": "",
+    "is_active": true,
+    "created_at": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": "1035",
+    "name": "James E Luoma",
+    "position": "Employee",
+    "notes": "",
+    "is_active": true,
+    "created_at": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": "1036",
+    "name": "Feliz Mejia",
+    "position": "Employee",
+    "notes": "",
+    "is_active": true,
+    "created_at": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": "1037",
+    "name": "Brian Vaughan",
+    "position": "Employee",
+    "notes": "",
+    "is_active": true,
+    "created_at": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": "1038",
+    "name": "Ronald Zapata",
+    "position": "Log Inventory",
+    "notes": "",
+    "is_active": true,
+    "created_at": "2024-01-15T10:30:00Z"
+  },
+  {
+    "id": "1038",
+    "name": "Segundo E Zapata",
+    "position": "Employee",
+    "notes": "",
+    "is_active": true,
+    "created_at": "2024-01-15T10:30:00Z"
+  }
+]
